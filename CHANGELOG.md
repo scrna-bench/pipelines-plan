@@ -14,6 +14,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - phase timings are obkit 0.2.0 events (`obkit-events.jsonl`, timing only) instead of `timings.json`; resolutions and clustering runs stay in `clustering_info.json`
 - modules parse their arguments with obkit's cli and declare no param defaults: the plan sets every param explicitly
 - omnibenchmark is pinned in `pixi.toml` (0.8.2); CI validates with it
+- every pipeline builds its neighbour graph once, timed as its own `neighbors` phase: clustering times no longer include it (OSCA rebuilt the graph for every clustering run, scrapper and bixverse once per algorithm, and scanpy/rapids timed it with UMAP)
+- each clustering call of the resolution search is its own phase (`louvain_run`, `leiden_run`); `num_runs` and `per_run_seconds` in the timings come from them
 
 ### Added
 
