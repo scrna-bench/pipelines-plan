@@ -1,6 +1,7 @@
 name: py_scanpy
 channels:
 - conda-forge
+- https://prefix.dev/almost-conductor
 - nodefaults
 dependencies:
 - _openmp_mutex ==4.5 20_gnu
@@ -130,6 +131,4 @@ dependencies:
 - typing_extensions ==4.16.0 pyhcf101f3_0
 - tzdata ==2026e h5d301ff_0
 - wheel ==0.48.0 pyhd8ed1ab_0
-- pip
-- pip:
-  - obkit==0.0.4
+- obkit ==0.2.0 pyh4616a5c_0

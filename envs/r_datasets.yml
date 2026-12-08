@@ -254,6 +254,7 @@ dependencies:
 - libstdcxx-devel_linux-64 ==16.2.0 h86e191b_107
 - python_abi ==3.13 9_cp313
 - r-abind ==1.4_8 r45hc72bb7e_1
+- r-argparser ==0.7.3 r45hc72bb7e_0
 - r-assertthat ==0.2.1 r45hc72bb7e_6
 - r-bh ==1.90.0_1 r45hc72bb7e_0
 - r-biocmanager ==1.30.27 r45hc72bb7e_0
@@ -296,4 +297,4 @@ dependencies:
 - tzdata ==2026e h5d301ff_0
 - xmltodict ==1.0.4 pyhcf101f3_0
 - yq ==4.4.5 pyh5ded981_0
-- r-obkit ==0.0.4 h4616a5c_0
+- r-obkit ==0.2.0 h4616a5c_0

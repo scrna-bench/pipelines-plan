@@ -2,6 +2,7 @@ name: py_rsc014
 channels:
 - rapidsai
 - conda-forge
+- https://prefix.dev/almost-conductor
 - nodefaults
 dependencies:
 - _openmp_mutex ==4.5 20_gnu
@@ -299,7 +300,7 @@ dependencies:
 - dask-cudf ==26.2.1 cuda12_260205_5b9658c4
 - distributed-ucxx ==0.48.0 260204_bb8b93e1_h687f018
 - rapids-dask-dependency ==26.2.0 260204_5b7780c0
+- obkit ==0.2.0 pyh4616a5c_0
 - pip
 - pip:
   - rapids-singlecell==0.14.1
-  - obkit==0.0.4

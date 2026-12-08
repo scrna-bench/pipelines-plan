@@ -208,6 +208,7 @@ dependencies:
 - libgcc-devel_linux-64 ==16.2.0 he3ce08f_107
 - libstdcxx-devel_linux-64 ==16.2.0 h86e191b_107
 - r-abind ==1.4_8 r45hc72bb7e_1
+- r-argparser ==0.7.3 r45hc72bb7e_0
 - r-assertthat ==0.2.1 r45hc72bb7e_6
 - r-callr ==3.7.6 r45hc72bb7e_2
 - r-cpp11 ==0.5.5 r45h785f33e_0
@@ -244,4 +245,4 @@ dependencies:
 - tzdata ==2026e h5d301ff_0
 - r-bixverse ==0.6.3 hb0f4dca_0
 - r-manifoldsr ==0.3.8 hb0f4dca_0
-- r-obkit ==0.0.4 h4616a5c_0
+- r-obkit ==0.2.0 h4616a5c_0

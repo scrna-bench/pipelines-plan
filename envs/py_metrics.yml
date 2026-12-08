@@ -1,6 +1,7 @@
 name: py_metrics
 channels:
 - conda-forge
+- https://prefix.dev/almost-conductor
 - nodefaults
 dependencies:
 - _openmp_mutex ==4.5 20_gnu
@@ -44,3 +45,4 @@ dependencies:
 - python_abi ==3.12 9_cp312
 - threadpoolctl ==3.8.0 pyhc455866_0
 - tzdata ==2026e h5d301ff_0
+- obkit ==0.2.0 pyh4616a5c_0

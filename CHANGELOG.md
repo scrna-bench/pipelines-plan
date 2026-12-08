@@ -11,7 +11,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - port to omnibenchmark api 0.8: named entrypoints (one module per dataset and per pipeline), underscore ids, `--output id=PATH` outputs
 - modules own their environments (pixi/rv lock projects built into GHCR images); the plan's apptainer definitions are gone
 - `metrics` is a gather per dataset (tidy `metrics.tsv`, one row per run and clustering algorithm); the report is a global gather instead of a metric collector
-- phase timings are obkit events (`obkit-events.jsonl`) instead of `timings.json`
+- phase timings are obkit 0.2.0 events (`obkit-events.jsonl`, timing only) instead of `timings.json`; resolutions and clustering runs stay in `clustering_info.json`
+- modules parse their arguments with obkit's cli and declare no param defaults: the plan sets every param explicitly
 - omnibenchmark is pinned in `pixi.toml`; CI validates with it
 
 ### Added
