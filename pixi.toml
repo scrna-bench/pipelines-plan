@@ -9,7 +9,7 @@ platforms = ["linux-64", "osx-arm64"]
 python = "3.14.*"
 
 [pypi-dependencies]
-omnibenchmark = "==0.8.0"
+omnibenchmark = "==0.8.2"
 
 [tasks]
 validate = "ob validate plan benchmark.yaml"

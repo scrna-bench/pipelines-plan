@@ -105,7 +105,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/c1/d4/59e74daffcb57a07668852eeeb6035af9f32cbfd7a1d2511f17d2fe6a738/smmap-5.0.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c9/93/3d762cde7834eccf21d616fc39eeece8c78423d58e6151c22419215ed7ce/snakemake-9.27.2-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/cb/0c/c769cbb4efdb2187db62ecf53a9fe1310306be37c065a1bbe4356b0a5e0b/omnibenchmark-0.8.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/d6/26/1ff2b0721ac66a3ec5b1402b333110b352ab0a8724052ac279a7b82d40c4/tenacity-9.2.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/d7/0d/6caab33488dc9d26440c24221fa610c7c8b83c30715ab45d31f0e004308e/fastjsonschema-2.22.3-py3-none-any.whl
@@ -119,6 +118,7 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/f0/0f/310fb31e39e2d734ccaa2c0fb981ee41f7bd5056ce9bc29b2248bd569169/humanfriendly-10.0-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f0/f0/df73f6abc9b5910e43612ae28c7b6f666af80c4edd46a216ef47599ab6cb/snakemake_interface_report_plugins-1.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f1/d9/7fb5aa316bc299258e68c73ba3bddbc499654a07f151cba08f6153988714/pathspec-1.1.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/f7/8c/69bf7e0fc86c5b1c5c2586f3e139a2168d87ef8ad6dc533a4f38ec40561a/omnibenchmark-0.8.2-py3-none-any.whl
       osx-arm64:
       - conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.14-9_cp314.conda
@@ -199,7 +199,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/c1/d4/59e74daffcb57a07668852eeeb6035af9f32cbfd7a1d2511f17d2fe6a738/smmap-5.0.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c9/93/3d762cde7834eccf21d616fc39eeece8c78423d58e6151c22419215ed7ce/snakemake-9.27.2-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/cb/0c/c769cbb4efdb2187db62ecf53a9fe1310306be37c065a1bbe4356b0a5e0b/omnibenchmark-0.8.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/cf/e2/d62aeaf8ab3fb9d232c3fb7e92a785e44590786b7d28e8a9244f78f7f7c8/sqlalchemy-2.0.58-cp314-cp314-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/d6/26/1ff2b0721ac66a3ec5b1402b333110b352ab0a8724052ac279a7b82d40c4/tenacity-9.2.1-py3-none-any.whl
@@ -213,6 +212,7 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/f0/0f/310fb31e39e2d734ccaa2c0fb981ee41f7bd5056ce9bc29b2248bd569169/humanfriendly-10.0-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f0/f0/df73f6abc9b5910e43612ae28c7b6f666af80c4edd46a216ef47599ab6cb/snakemake_interface_report_plugins-1.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f1/d9/7fb5aa316bc299258e68c73ba3bddbc499654a07f151cba08f6153988714/pathspec-1.1.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/f7/8c/69bf7e0fc86c5b1c5c2586f3e139a2168d87ef8ad6dc533a4f38ec40561a/omnibenchmark-0.8.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f8/c5/b34ca079b7906eb043c53c06896b4e42f3ca9efa97ac10e4e254c88e2ca6/wrapt-2.5.2-cp314-cp314-macosx_11_0_arm64.whl
 packages:
 - conda: https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
@@ -1560,43 +1560,6 @@ packages:
   - peppy ; extra == 'all'
   - pygments ; extra == 'all'
   requires_python: '>=3.11'
-- pypi: https://files.pythonhosted.org/packages/cb/0c/c769cbb4efdb2187db62ecf53a9fe1310306be37c065a1bbe4356b0a5e0b/omnibenchmark-0.8.0-py3-none-any.whl
-  name: omnibenchmark
-  version: 0.8.0
-  sha256: d12ca730bd1a962b5b3567b85107ea749593c30b8c4b6dfaf377043e3872ad89
-  requires_dist:
-  - click>=8.1.7
-  - python-dateutil>=2.9.0.post0
-  - filelock>=3.4.0
-  - spdx-license-list>=3.19
-  - pyyaml
-  - humanfriendly
-  - pydantic
-  - python-dotenv>=1.0.0
-  - dulwich>=0.22.0
-  - pathspec>=0.12.0
-  - rich>=13.0.0
-  - snakemake>=9.0
-  - copier>=9.0.0
-  - pydot>=3.0.2
-  - tqdm>=4.66.4
-  - boto3>=1.34.102 ; extra == 's3'
-  - snakemake-storage-plugin-s3>=0.2.12 ; extra == 's3'
-  - snakemake-executor-plugin-slurm>=1.4.0,<2.0.0 ; extra == 'slurm'
-  - pandas ; extra == 'slurm'
-  - ipython ; extra == 'dev'
-  - pre-commit ; extra == 'dev'
-  - ruff ; extra == 'dev'
-  - typing-extensions ; extra == 'dev'
-  - isort ; extra == 'dev'
-  - pyright ; extra == 'dev'
-  - pytest-cov>=4.1.0 ; extra == 'test'
-  - pytest-split>=0.9.0 ; extra == 'test'
-  - pytest-xdist>=3.6.1 ; extra == 'test'
-  - testcontainers>=4.5.1 ; extra == 'test'
-  - pytest-timeout==2.3.1 ; extra == 'test'
-  - s3fs>=2023.12.0 ; extra == 'test'
-  requires_python: '>=3.12.0,<3.14'
 - pypi: https://files.pythonhosted.org/packages/cf/e2/d62aeaf8ab3fb9d232c3fb7e92a785e44590786b7d28e8a9244f78f7f7c8/sqlalchemy-2.0.58-cp314-cp314-macosx_11_0_arm64.whl
   name: sqlalchemy
   version: 2.0.58
@@ -1772,6 +1735,43 @@ packages:
   - typing-extensions>=4 ; extra == 'optional'
   - google-re2>=1.1 ; extra == 're2'
   requires_python: '>=3.9'
+- pypi: https://files.pythonhosted.org/packages/f7/8c/69bf7e0fc86c5b1c5c2586f3e139a2168d87ef8ad6dc533a4f38ec40561a/omnibenchmark-0.8.2-py3-none-any.whl
+  name: omnibenchmark
+  version: 0.8.2
+  sha256: a19098f1c476064a5cebc1de0b62a25a0785b255ca647e1b3a763b69be33bd8a
+  requires_dist:
+  - click>=8.1.7
+  - python-dateutil>=2.9.0.post0
+  - filelock>=3.4.0
+  - spdx-license-list>=3.19
+  - pyyaml
+  - humanfriendly
+  - pydantic
+  - python-dotenv>=1.0.0
+  - dulwich>=0.22.0
+  - pathspec>=0.12.0
+  - rich>=13.0.0
+  - snakemake>=9.0
+  - copier>=9.0.0
+  - pydot>=3.0.2
+  - tqdm>=4.66.4
+  - boto3>=1.34.102 ; extra == 's3'
+  - snakemake-storage-plugin-s3>=0.2.12 ; extra == 's3'
+  - snakemake-executor-plugin-slurm>=1.4.0,<2.0.0 ; extra == 'slurm'
+  - pandas ; extra == 'slurm'
+  - ipython ; extra == 'dev'
+  - pre-commit ; extra == 'dev'
+  - ruff ; extra == 'dev'
+  - typing-extensions ; extra == 'dev'
+  - isort ; extra == 'dev'
+  - ty ; extra == 'dev'
+  - pytest-cov>=4.1.0 ; extra == 'test'
+  - pytest-split>=0.9.0 ; extra == 'test'
+  - pytest-xdist>=3.6.1 ; extra == 'test'
+  - testcontainers>=4.5.1 ; extra == 'test'
+  - pytest-timeout==2.3.1 ; extra == 'test'
+  - s3fs>=2023.12.0 ; extra == 'test'
+  requires_python: '>=3.12.0,<3.16'
 - pypi: https://files.pythonhosted.org/packages/f8/c5/b34ca079b7906eb043c53c06896b4e42f3ca9efa97ac10e4e254c88e2ca6/wrapt-2.5.2-cp314-cp314-macosx_11_0_arm64.whl
   name: wrapt
   version: 2.5.2

@@ -13,7 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `metrics` is a gather per dataset (tidy `metrics.tsv`, one row per run and clustering algorithm); the report is a global gather instead of a metric collector
 - phase timings are obkit 0.2.0 events (`obkit-events.jsonl`, timing only) instead of `timings.json`; resolutions and clustering runs stay in `clustering_info.json`
 - modules parse their arguments with obkit's cli and declare no param defaults: the plan sets every param explicitly
-- omnibenchmark is pinned in `pixi.toml`; CI validates with it
+- omnibenchmark is pinned in `pixi.toml` (0.8.2); CI validates with it
 
 ### Added
 
